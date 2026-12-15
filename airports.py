@@ -73,7 +73,7 @@ def get_flights_from_iata(iata: str) -> list:
     """Given an IATA get the flights that are departing from that airport from Airlabs"""
     base_url = "https://airlabs.co"
     response = requests.get(
-        base_url + f"./api/v9/schedules?dep_iata={iata}&api_key=53a9e305-e086-46a6-bd41-e2f75770980b")
+        base_url + f"/api/v9/schedules?dep_iata={iata}&api_key=53a9e305-e086-46a6-bd41-e2f75770980b")
     if response.status_code != 200:
         raise requests.exceptions.HTTPError("Unable retrieve flight data")
     departures = response.json()
