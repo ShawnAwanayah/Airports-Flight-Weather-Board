@@ -156,5 +156,4 @@ def main():
 
 
 if __name__ == "__main__":
-    print(load_weather_for_location("djdk"))
-    # main()
+    main()
